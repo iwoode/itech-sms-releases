@@ -1,0 +1,12 @@
+{
+  "published": "2026-12-03T07:13:32.773Z",
+  "censusYear": 2027,
+  "censusMonth": 2,
+  "monthByYear": {
+    "2025": 5,
+    "2026": 2,
+    "2027": 2
+  },
+  "sourceHash": "d311c5f79fdbec1c4ed782666aa489606cdecf6fc51c3b56dc358adff27d7578",
+  "size": 270971
+}
